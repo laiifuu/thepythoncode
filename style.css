@@ -1,0 +1,20 @@
+.logo {
+  width: 200px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.btn-primary-main {
+  background-color: #4A8DC8;
+  border-color: #4A8DC8;
+  border-radius: 4px;
+
+}
+
+.btn-primary-main:hover {
+  background-color: #316592;
+  border-color: #316592;
+}
