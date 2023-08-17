@@ -26,7 +26,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body class="bg-body-tertiary">
-    <header class="fixed-top">
+    <header>
       <nav class="navbar navbar-expand-lg bg-body-tertiary p-3">
         <div class="container-xl px-0">
           <a class="navbar-brand py-0 logo" href="https://thepythoncode.com/"
@@ -306,5 +306,43 @@
         </form>
       </div>
     </header>
+
+    <main>
+      <section class="ebooks-section d-flex flex-column container-fluid gap-4 align-items-center bg-body mt-5 p-3" id="ebooks-section">
+        <h1 class="text-center text-uppercase fw-bold">Check out our e-books!</h1>
+        <!-- here starts the carousel  -->
+        <div id="ebooksCarousel" class="carousel slide">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <!-- This is the ebook card  -->
+              <div class="card border-0 d-flex flex-column flex-sm-row">
+                <img src="book-img.jpg" class="card-img-top ebook-card-img w-sm-50" alt="...">
+                <div class="card-body text-center">
+                  <h4 class="card-title text-uppercase fw-bold">e-book title</h4>
+                  <p class="card-text d-none">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                  <a href="#" class="btn btn-primary btn-primary-main fw-bold mt-3">MORE INFO</a>
+                </div>
+              </div>
+                
+            </div>
+            <div class="carousel-item">
+             
+            </div>
+            <div class="carousel-item">
+             
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#ebooksCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#ebooksCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </section>
+      
+    </main>
   </body>
 </html>
