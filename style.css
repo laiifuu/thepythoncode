@@ -40,3 +40,14 @@ img {
   }
 }
 
+.topic-bg {
+  background-color: #4A8DC8;
+}
+
+.topic-bg:hover {
+  background-color: #316592;
+  border-color: #316592;
+}
+.arrow-icon {
+  width: 24px;
+}
