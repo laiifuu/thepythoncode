@@ -18,3 +18,25 @@ img {
   background-color: #316592;
   border-color: #316592;
 }
+
+.tag {
+  background-color: #4A8DC8;
+  border-color: #4A8DC8;
+  border-radius: 50px;
+  font-size: 10px;
+}
+
+.text-primary-color-main {
+  color: #316592 !important;
+}
+
+.card-author-info {
+  font-size: 12px;
+}
+
+@media screen and (min-width: 992px){
+  .card-img{
+    width: 50%;
+  }
+}
+
