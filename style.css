@@ -11,7 +11,6 @@ img {
   background-color: #4A8DC8;
   border-color: #4A8DC8;
   border-radius: 4px;
-
 }
 
 .btn-primary-main:hover {
@@ -50,4 +49,23 @@ img {
 }
 .arrow-icon {
   width: 24px;
+}
+
+.bg-dark-main {
+  background-color: #16161A;
+}
+
+.footer-logo {
+  margin-top: 150px;
+}
+
+.footer-logo svg {
+  fill: #fff;
+}
+
+@media screen and (min-width: 992px){
+  .footer-logo{
+    margin-top: 0;
+    width: 40%;
+  }
 }
