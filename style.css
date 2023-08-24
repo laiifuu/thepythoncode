@@ -11,7 +11,6 @@ img {
   background-color: #4A8DC8;
   border-color: #4A8DC8;
   border-radius: 4px;
-
 }
 
 .btn-primary-main:hover {
@@ -29,4 +28,55 @@ img {
 
 .ebook-card-img{
   width: 320px;
+}
+.tag {
+  background-color: #4A8DC8;
+  border-color: #4A8DC8;
+  border-radius: 50px;
+  font-size: 10px;
+}
+
+.text-primary-color-main {
+  color: #316592 !important;
+}
+
+.card-author-info {
+  font-size: 12px;
+}
+
+@media screen and (min-width: 992px){
+  .card-img{
+    width: 50%;
+  }
+}
+
+.topic-bg {
+  background-color: #4A8DC8;
+}
+
+.topic-bg:hover {
+  background-color: #316592;
+  border-color: #316592;
+}
+.arrow-icon {
+  width: 24px;
+}
+
+.bg-dark-main {
+  background-color: #16161A;
+}
+
+.footer-logo {
+  margin-top: 150px;
+}
+
+.footer-logo svg {
+  fill: #fff;
+}
+
+@media screen and (min-width: 992px){
+  .footer-logo{
+    margin-top: 0;
+    width: 40%;
+  }
 }
