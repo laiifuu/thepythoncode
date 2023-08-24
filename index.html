@@ -311,7 +311,7 @@
 
           <!-- Should I keep this button??-->
           <button
-            class="btn btn-primary fw-bold btn-primary-main"
+            class="btn btn-primary fw-bold btn-primary-main text-uppercase "
             type="submit"
           >
             Search
@@ -320,45 +320,97 @@
       </div>
     </header>
 
-    <main>
-      <section class="ebooks-section d-flex flex-column container-fluid gap-4 align-items-center bg-body mt-5 p-3" id="ebooks-section">
+    <main class="container pt-3 pb-5 mb-5">
+      <section class="shadow-sm rounded-1 ebooks-section d-flex flex-column container-fluid align-items-center bg-body p-3 mb-5" id="ebooks-section">
         <h1 class="text-center text-uppercase fw-bold">Check out our e-books!</h1>
         <!-- here starts the carousel  -->
-        <div id="ebooksCarousel" class="carousel slide">
+        <div id="ebooks-carousel" class="carousel slide w-100">
+          
           <div class="carousel-inner">
+
             <div class="carousel-item active">
-              <!-- This is the ebook card  -->
-              <div class="card border-0 d-flex flex-column flex-sm-row">
-                <img src="book-img.jpg" class="card-img-top ebook-card-img w-sm-50" alt="...">
-                <div class="card-body text-center">
-                  <h4 class="card-title text-uppercase fw-bold">e-book title</h4>
-                  <p class="card-text d-none">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
-                  <a href="#" class="btn btn-primary btn-primary-main fw-bold mt-3">MORE INFO</a>
+              <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+                <img src="book-img.jpg" class="card-img-top ebook-card-img" alt="...">
+                <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                  <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                    Add ebook title here
+                  </h3>
+                  <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                    This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                  </p>
+                  <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                    more info
+                  </button>
                 </div>
               </div>
-                
             </div>
+            
             <div class="carousel-item">
-             
+              <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+                <img src="book-img.jpg" class="card-img-top ebook-card-img" alt="...">
+                <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                  <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                    Add ebook title here
+                  </h3>
+                  <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                    This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                  </p>
+                  <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                    more info
+                  </button>
+                </div>
+              </div>
             </div>
+
             <div class="carousel-item">
-             
+              <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+                <img src="book-img.jpg" class="card-img-top ebook-card-img" alt="...">
+                <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                  <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                    Add ebook title here
+                  </h3>
+                  <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                    This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                  </p>
+                  <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                    more info
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+                <img src="book-img.jpg" class="card-img-top ebook-card-img" alt="...">
+                <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                  <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                    Add ebook title here
+                  </h3>
+                  <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                    This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                  </p>
+                  <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                    more info
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#ebooksCarousel" data-bs-slide="prev">
+
+          <button class="carousel-control-prev" type="button" data-bs-target="#ebooks-carousel" data-bs-slide="prev">
             <span class="carousel-control-prev-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Previous</span>
           </button>
-          <button class="carousel-control-next" type="button" data-bs-target="#ebooksCarousel" data-bs-slide="next">
+          <button class="carousel-control-next" type="button" data-bs-target="#ebooks-carousel" data-bs-slide="next">
             <span class="carousel-control-next-icon" aria-hidden="true"></span>
             <span class="visually-hidden">Next</span>
           </button>
         </div>
       </section>
       
-    </main>
+    
 
-    <main class="container pt-3 pb-5 mb-5">
+    
       <section id="recent-tutorials-section container-fluid" class="mb-5">
         <div class="row  g-4">
 
