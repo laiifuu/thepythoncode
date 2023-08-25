@@ -1,0 +1,18 @@
+{% if article.authors.all %}
+    {% for author in article.authors.all %}
+        <div class="d-flex align-items-center">
+            <img src="/media/{% if author.profile_picture %}{{author.profile_picture}}{% else %}authors/default.png{% endif %}" alt="{{author.user.first_name}} {{author.user.last_name}}" class="rounded-circle" style="width: 30px; height: 30px;" />
+            {% if author.is_listed %}
+                <a href="/author/{{author.slug}}" rel="author" style="font-size: 13px; margin-left: 5px;">
+                    {{author.user.first_name}} {{author.user.last_name}} 
+                </a>
+            {% else %}
+                <span style="font-size: 13px; margin-left: 5px;">{{author.user.first_name}} {{author.user.last_name}} ·</span>
+            {% endif %}
+            {% if not forloop.last %} · {% endif %}
+        </div>
+    {% endfor %}
+{% else %}
+    <span style="font-size: 12px;">Guest Contributor</span>
+{% endif %}
+<span style="font-size: 13px;" class="fw-bold text-primary-color-main text-capitalize">{{article.last_modified|date:'b Y'}}</span>

@@ -1,0 +1,539 @@
+{% extends 'base_nosidebar.html' %}
+{% block head_content %}
+{% load static %}
+<meta property="og:image" content="{{request.scheme}}://{{request.get_host}}/media/articles/handling-files-in-python-using-os-module.jpg" />
+<meta property="og:image:width" content="600" />
+<meta property="og:image:height" content="315" />
+<meta name="description" content="Python programming tutorials and recipes on wide variety of topics, all tutorials are free." />
+<link rel="stylesheet" href="{% static 'css/home-style.css' %}" />
+{% endblock head_content %}
+{% block body_content %}
+<header>
+    <div class="p-3 bg-dark-main">
+        <form class="d-flex container px-0" role="search">
+          <div class="input-group">
+            <span class="input-group-text" id="basic-addon1"
+              ><i class="fa-solid fa-magnifying-glass"></i
+            ></span>
+            <input
+              type="search"
+              class="form-control me-2"
+              placeholder="Search"
+              aria-label="Search"
+              aria-describedby="basic-addon1"
+            />
+          </div>
+
+          <!-- Should I keep this button??-->
+          <button
+            class="btn btn-primary fw-bold btn-primary-main text-uppercase "
+            type="submit"
+          >
+            Search
+          </button>
+        </form>
+      </div>
+</header>
+<main class="container pt-3 pb-5 mb-5">
+    <section class="shadow-sm rounded-1 ebooks-section d-flex flex-column container-fluid align-items-center bg-body p-3 mb-5" id="ebooks-section">
+      <h1 class="text-center text-uppercase fw-bold">Check out our e-books!</h1>
+      <!-- here starts the carousel  -->
+      <div id="ebooks-carousel" class="carousel slide w-100">
+        
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+              <img src="https://lemonsqueezy.imgix.net/media/35148/822bd8a2-b779-439b-96a2-a1ec7572c651.jpg?fit=clip&h=1000&ixlib=php-3.3.1&w=1000&s=7f5c4febb6e70b8300a19b4ee69935fe" class="card-img-top ebook-card-img" alt="...">
+              <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                  Add ebook title here
+                </h3>
+                <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                  This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                </p>
+                <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                  more info
+                </button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="carousel-item">
+            <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+              <img src="https://lemonsqueezy.imgix.net/media/35148/822bd8a2-b779-439b-96a2-a1ec7572c651.jpg?fit=clip&h=1000&ixlib=php-3.3.1&w=1000&s=7f5c4febb6e70b8300a19b4ee69935fe" class="card-img-top ebook-card-img" alt="...">
+              <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                  Add ebook title here
+                </h3>
+                <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                  This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                </p>
+                <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                  more info
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+              <img src="book-img.jpg" class="card-img-top ebook-card-img" alt="...">
+              <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                  Add ebook title here
+                </h3>
+                <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                  This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                </p>
+                <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                  more info
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="card h-100 p-0 d-md-flex flex-md-row border-0">
+              <img src="book-img.jpg" class="card-img-top ebook-card-img" alt="...">
+              <div class="card-body d-flex flex-column align-items-center align-items-md-start gap-3 my-lg-4">
+                <h3 class="card-title fw-bold text-uppercase mb-0 text-center text-md-start">
+                  Add ebook title here
+                </h3>
+                <p class="card-text mb-0 d-none d-sm-block text-center text-md-start" >
+                  This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content. This is a wider card with supporting text below as a natural lead-in to additional content.
+                </p>
+                <button class="btn btn-primary fw-bold btn-primary-main text-uppercase mt-auto" type="submit">
+                  more info
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#ebooks-carousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#ebooks-carousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+    </section>
+    
+  
+    <section id="recent-tutorials-section container-fluid" class="mb-5">
+        <div class="row g-4">
+            <div class="col-12">
+                <div class="d-flex flex flex-md-row align-items-baseline justify-content-center justify-content-sm-between gap-md-2">
+                    <h2 class="fw-bold text-uppercase mb-0">Most recent tutorials</h2>
+                    <a href="https://thepythoncode.com/articles?o=date" class="d-none d-sm-block text-decoration-none">View tutorials...</a>
+                </div>
+            </div>
+    
+            {% for article in new_articles %}
+            {% if forloop.first %}
+            <div class="col-12 col-md-6 col-lg-12">
+                <div class="card h-100 p-0 d-lg-flex flex-lg-row">
+                    <img src="/media/{{article.image}}" class="card-img-top card-img" alt="{{article.title}}" />
+                    <div class="card-body d-flex flex-column align-items-start gap-2">
+                        <div class="d-flex flex-wrap align-items-center">
+                            {% for topic in article.topics.all %}
+                                <small class="tag p-1 px-2 fw-bold d-inline-block" style="font-size:12px; margin: 4px;">
+                                    <a href="/topic/{{topic.permalink}}" class="text-white" style="margin-top:-3px;">{{topic.name}}</a>
+                                </small>
+                            {% endfor %}
+                        </div>
+                        <h4 style="font-size: 1.25rem;" class="card-title fw-bold mb-0">
+                            <a href="/article/{{article.permalink}}" class="stretched-link link-dark text-decoration-none">{{article.title}}</a>
+                        </h4>
+                        <p style="font-size: 15px;" class="card-text mb-0 d-none d-sm-block">
+                            {{article.meta_description}}
+                        </p>
+                        <p class="card-text text-primary-color-main card-author-info mt-auto">
+                            <small class="text-body-secondary text-primary-color-main">
+                                {% include 'includes/author_and_date.html' with article=article %}
+                            </small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% else %}
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 p-0">
+                    <img src="/media/{{article.image}}" class="card-img-top" alt="{{article.title}}">
+                    <div class="card-body d-flex flex-column align-items-start gap-2">
+                        <div class="d-flex flex-wrap align-items-center">
+                            {% for topic in article.topics.all %}
+                                <small class="tag p-1 px-2 fw-bold d-inline-block" style="font-size:11.5px; margin: 3.5px;">
+                                    <a href="/topic/{{topic.permalink}}" class="text-white" style="margin-top:-3px;">{{topic.name}}</a>
+                                </small>
+                            {% endfor %}
+                        </div>                        
+                        <h4 style="font-size: 1.25rem;" class="card-title fw-bold mb-0">
+                            <a href="/article/{{article.permalink}}" class="stretched-link link-dark text-decoration-none">{{article.title}}</a>
+                        </h4>
+                        <p style="font-size: 15px;" class="card-text mt-0 mb-0 d-none d-sm-block">
+                            {{article.meta_description}}
+                        </p>
+                        <p class="card-text text-primary-color-main mb-0 card-author-info mt-auto">
+                            <small class="text-body-secondary text-primary-color-main">
+                                {% include 'includes/author_and_date.html' with article=article %}
+                            </small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+            {% endfor %}
+        </div>
+    </section>
+    
+
+    <section id="popular-tutorials-section" class="mb-5">
+        <div class="row  g-4 justify-content-center">
+            <div class="col-12">
+                <div class="d-flex flex flex-md-row align-items-baseline justify-content-center justify-content-sm-between gap-md-2">
+                    <h2 class="fw-bold text-uppercase mb-0">Most Popular releases</h2>
+                    <a href="https://thepythoncode.com/articles?o=views" class="d-none d-sm-block text-decoration-none">View tutorials...</a>
+                </div>
+            </div>
+
+            {% for article in popular_articles %}
+            {% if forloop.first %}
+            <div class="col-12 col-md-6 col-lg-12">
+                <div class="card h-100 p-0 d-lg-flex flex-lg-row">
+                    <img src="/media/{{article.image}}" class="card-img-top card-img" alt="{{article.title}}" />
+                    <div class="card-body d-flex flex-column align-items-start gap-2">
+                        <h4 style="font-size: 1.25rem;" class="card-title fw-bold mb-0">
+                            <a href="/article/{{article.permalink}}" class="stretched-link link-dark text-decoration-none">{{article.title}}</a>
+                        </h4>
+                        <div class="d-flex flex-wrap align-items-center">
+                            {% for topic in article.topics.all %}
+                                <small class="tag p-1 px-2 fw-bold d-inline-block" style="font-size:12px; margin: 4px;">
+                                    <a href="/topic/{{topic.permalink}}" class="text-white" style="margin-top:-3px;">{{topic.name}}</a>
+                                </small>
+                            {% endfor %}
+                        </div>
+                        
+                        <p style="font-size: 15px;" class="card-text mb-0 d-none d-sm-block">
+                            {{article.meta_description}}
+                        </p>
+                        <p class="card-text text-primary-color-main card-author-info mt-auto">
+                            <small class="text-body-secondary text-primary-color-main">
+                                {% include 'includes/author_and_date.html' with article=article %}
+                            </small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% else %}
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 p-0">
+                    <img src="/media/{{article.image}}" class="card-img-top" alt="{{article.title}}">
+                    <div class="card-body d-flex flex-column align-items-start gap-2">
+                        <div class="d-flex flex-wrap align-items-center">
+                            {% for topic in article.topics.all %}
+                                <small class="tag p-1 px-2 fw-bold d-inline-block" style="font-size:11.5px; margin: 3.5px;">
+                                    <a href="/topic/{{topic.permalink}}" class="text-white" style="margin-top:-3px;">{{topic.name}}</a>
+                                </small>
+                            {% endfor %}
+                        </div>                        
+                        <h4 style="font-size: 1.25rem;" class="card-title fw-bold mb-0">
+                            <a href="/article/{{article.permalink}}" class="stretched-link link-dark text-decoration-none">{{article.title}}</a>
+                        </h4>
+                        <p style="font-size: 15px;" class="card-text mt-0 mb-0 d-none d-sm-block">
+                            {{article.meta_description}}
+                        </p>
+                        <p class="card-text text-primary-color-main mb-0 card-author-info mt-auto">
+                            <small class="text-body-secondary text-primary-color-main">
+                                {% include 'includes/author_and_date.html' with article=article %}
+                            </small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+            {% endfor %}
+        
+        </div>
+    </section>
+
+    <section id="browse-topic-section container-fluid" class="mb-5">
+      <div class="row g-4 justify-content-center">
+        <div class="col-12">
+          <div class="d-flex flex flex-md-row align-items-baseline justify-content-center justify-content-sm-between gap-md-2">
+            <h2 class="fw-bold text-uppercase mb-0">browse by topic</h2>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/machine-learning" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Machine Learning <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/ethical-hacking" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Ethical Hacking <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/game-development" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Game Development <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/computer-vision" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Computer Vision <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/general-python-topics" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">General Python Tutorials <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+        
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/python-standard-library" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Python Standard Library <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/using-apis-in-python" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Application Programming Interfaces <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/nlp" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Natural Language Processing <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/using-databases-in-python" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Database <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/finance" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Finance <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/web-programming" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Web Programming <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/web-scraping" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Web Scraping <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/healthcare" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Healthcare <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/gui-programming" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">GUI Programming <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/scapy" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Packet Manipulation <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/handling-pdf-files" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">PDF File Handling <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4  col-xl-3">
+          <div class="btn p-0 shadow-md h-100 card topic-bg text-white">
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <a href="/topic/python-for-multimedia" class="fs-5 fw-semibold mb-0 stretched-link text-white text-decoration-none">Python for Multimedia <span><i class="fa-solid fa-chevron-right fa-xs"></i></span></a>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <section id="tools-section" class="pb-5">
+      <div class="row  g-4 justify-content-center mb-5">
+
+        <div class="col-12">
+          <div class="d-flex flex flex-md-row align-items-baseline justify-content-center justify-content-sm-between gap-md-2">
+            <h2 class="fw-bold text-uppercase mb-0">Boost your coding skills with our AI tools!</h2>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="shadow-md h-100 card d-flex flex-column align-items-center p-3">
+            <img src="assets/images/robot-head.svg" class="card-img-top w-25 mt-2" alt="">
+
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <h3 class="card-title fw-bold"><a href="https://thepythoncode.com/assistant/code-assistant/" class="fs-5 fw-semibold mb-0 stretched-link text-dark text-decoration-none">Code Assistant</a></h3>
+              <p class="card-text mb-0" >
+                Your all-in-one coding companion. Get instant help fixing issues, improving code, adding features, or even just understanding code.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="shadow-md h-100 card d-flex flex-column align-items-center p-3">
+            <img src="assets/images/code.svg" class="card-img-top w-25 mt-2" alt="">
+
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <h3 class="card-title fw-bold"><a href="https://thepythoncode.com/assistant/code-generator/" class="fs-5 fw-semibold mb-0 stretched-link text-dark text-decoration-none">Code Generator</a></h3>
+              <p class="card-text mb-0" >
+                An innovative AI-powered tool that transforms your instructions into efficient Python code. Just say what you need, and it'll generate the code.                </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="shadow-md h-100 card d-flex flex-column align-items-center p-3">
+            <img src="assets/images/convert-sign.svg" class="card-img-top w-25 mt-2" alt="">
+
+            <div class="card-body d-flex flex-column justify-content-center align-items-center text-center">
+              <h3 class="card-title fw-bold"><a href="https://thepythoncode.com/assistant/code-converter/" class="fs-5 fw-semibold mb-0 stretched-link text-dark text-decoration-none">Code Converter</a></h3>
+              <p class="card-text mb-0" >
+                the AI-powered tool that is the bridge between Python and multiple other languages.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>  
+    </section>
+  </main>
+
+    <footer class="bg-dark-main mt-5">
+
+      <div class="container">
+        <div class="row justify-content-between position-relative">
+          
+          <div class="col-12 col-lg-6 mb-3 pb-3 position-absolute top-0 end-0 translate-middle-y">
+            <form action="/subscribe" method="POST" class="card p-4 d-flex flex-column gap-3 bg-dark rounded-2 d-block align-items-center align-items-lg-start">
+              <h4 class="mb-0 text-white text-uppercase fw-bold">Join our newsletter!</h4>
+              <p class="mb-0 text-white text-center">Keep up to date on everything Python related</p>
+              <input type="hidden" name="csrfmiddlewaretoken" value="FekLdhJ2Rj85NFDZqmTOHSMrSPRQxCGvlipnGNGbMhCBOovXpuRH5pNXvtmkceAL">
+              <label for="id_email" class="visually-hidden">Email address</label>
+              <input id="id_email" type="email" class="form-control" placeholder="Add your email address here..." required>
+              <input type="hidden" name="form" value="3">
+              <input type="hidden" name="next" value="/">
+              <button class="btn btn-primary btn-primary-main mt-2" type="button">Subscribe</button>
+            </form>
+          </div>
+
+          <div class="col-12 mt-5 mb-3 mb-lg-5 pt-3">
+            <img src="assets/images/logo.svg" alt="Company Logo" class="footer-logo">
+          </div>
+          <div class="col-12 col-sm-6 col-lg-3 mb-3 text-white text-center text-sm-start">
+            <h5 class="fw-bold text-uppercase">e-books</h5>
+            <ul class="nav flex-column gap-2">
+              <li class="nav-item mb-2"><a href="/ethical-hacking-with-python-ebook" class="nav-link p-0 text-white text-decoration-underline">Ethical Hacking with Python</a></li>
+              <li class="nav-item mb-2"><a href="/practical-python-pdf-processing-ebook" class="nav-link p-0 text-white text-decoration-underline">Practical Python PDF Processing</a></li>
+              <li class="nav-item mb-2"><a href="/build-an-automatic-number-plate-recognition-system-with-opencv-and-yolo-ebook" class="nav-link p-0 text-white text-decoration-underline">Mastering YOLO: Build an Automatic Number Plate Recognition System</a></li>
+            </ul>
+          </div> 
+          
+
+          <div class="col-12 col-sm-6 col-lg-3 mb-3 text-white text-center text-sm-start">
+            <h5 class="fw-bold text-uppercase">tools</h5>
+            <ul class="nav flex-column gap-2">
+              <li class="nav-item mb-2"><a href="/assistant/code-generator/" class="nav-link p-0 text-white text-decoration-underline">Code Generator</a></li>
+              <li class="nav-item mb-2"><a href="/assistant/code-assistant/" class="nav-link p-0 text-white text-decoration-underline">Code Assistant</a></li>
+              <li class="nav-item mb-2"><a href="/assistant/code-converter/" class="nav-link p-0 text-white text-decoration-underline">Code Convertor</a></li>
+            </ul>
+          </div>
+  
+
+          <div class="col-12 col-sm-6 col-lg-3 mb-3 text-white text-center text-sm-start">
+            <h5 class="fw-bold text-uppercase">navigation</h5>
+            <ul class="nav flex-column gap-2">
+              <li class="nav-item mb-2"><a href="/" class="nav-link p-0 text-white text-decoration-underline">Home</a></li>
+              <li class="nav-item mb-2"><a href="/articles?o=date" class="nav-link p-0 text-white text-decoration-underline">Tutorials</a></li>
+              <li class="nav-item mb-2"><a href="/write-with-us" class="nav-link p-0 text-white text-decoration-underline">Write with Us</a></li>
+              <li class="nav-item mb-2"><a href="/about" class="nav-link p-0 text-white text-decoration-underline">About Us</a></li>
+              <li class="nav-item mb-2"><a href="/contact" class="nav-link p-0 text-white text-decoration-underline">Contact Us</a></li>
+            </ul>
+          </div>
+    
+          <div class="col-12 col-sm-6 col-lg-3 mb-3 text-white text-center text-sm-start">
+            <h5 class="fw-bold text-uppercase">useful links</h5>
+            <ul class="nav flex-column gap-2">
+              <li class="nav-item mb-2"><a href="/privacy-policy" class="nav-link p-0 text-white text-decoration-underline">Privacy Policy</a></li>
+              <li class="nav-item mb-2"><a href="https://www.thepythoncode.com/direct-sales.html" class="nav-link p-0 text-white text-decoration-underline">Advertise</a></li>
+              <li class="nav-item mb-2"><a href="/resources" class="nav-link p-0 text-white text-decoration-underline">Learning Ressources</a></li>
+              <li class="nav-item mb-2">Follow Us:</li>
+              <li>
+                 <ul class="list-unstyled d-flex gap-3 justify-content-center justify-content-sm-start">
+                  <li><a class="link-body-emphasis" href="https://twitter.com/ThePythonCode1"><i class="fa-brands fa-square-x-twitter fa-2xl social-media" style="color: #ffffff;"></i></a></li>
+                  <li><a class="link-body-emphasis" href="https://github.com/x4nth055"><i class="fa-brands fa-square-github fa-2xl social-media" style="color: #ffffff;"></i></a></li>
+                  <li><a class="link-body-emphasis" href="https://www.facebook.com/thepythoncode"><i class="fa-brands fa-square-facebook fa-2xl social-media" style="color: #ffffff;"></i></a></li>
+                </ul> 
+              </li>
+            </ul>
+          </div>
+    
+        </div>
+    
+        <div class="d-flex flex-column flex-sm-row justify-content-center text-white pt-4 border-top">
+          <p class="text-center">© 2023 ThePythonCode, Inc. All rights reserved.</p>
+        </div>
+      </div>
+      
+    </footer>
+{% endblock %}
+{% block foot_content %}
+{% endblock foot_content %}
