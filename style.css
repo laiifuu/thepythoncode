@@ -93,6 +93,11 @@ img {
   background-color: #16161A;
 }
 
+.right-cheveron {
+  width: 20px;
+  height: 20px;
+}
+
 .footer-logo {
   margin-top: 150px;
 }
